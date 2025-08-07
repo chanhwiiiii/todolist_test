@@ -1,0 +1,18 @@
+.wrapper {
+  background-color: aqua;
+  padding: 2rem;
+  color: #333;
+  font-size: 2rem;
+  &.inverted {
+    color: #fff;
+    background-color: #333;
+    border: 2px solid royalblue;
+  }
+}
+
+:global {
+  .something {
+  font-weight: 700;
+  color: orange;
+  }
+}

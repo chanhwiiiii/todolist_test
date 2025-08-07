@@ -1,0 +1,9 @@
+@charset "utf-8";
+
+:local .wrapper {
+  color: orange;
+}
+
+:local .inverted {
+  color: royalblue;
+}
